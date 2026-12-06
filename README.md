@@ -2,8 +2,6 @@
 
 Five small, runnable setups for learning how agent harnesses, orchestrators and agent environments work. Run them, break them, and change them. Everything works against `sample-project/`, a tiny Python ledger with three seeded bugs and tests that catch them.
 
-How the labs map to a learning path: labs 1 and 3 are the core of Patchwork (stages 3 and 5), lab 2 is stage 2, and lab 4 is stage 4.
-
 | Lab | You'll see | Layer |
 |---|---|---|
 | 1. `lab1-harness/` | An agent loop in ~300 lines: tools, permissions, hooks, context, budget, trace | Harness |
@@ -126,7 +124,7 @@ Each trial starts from a clean copy. A trial passes only if the task's check pas
 
 **Use it whenever you change anything** in lab 1: a prompt, a tool description, a hook, the model or effort. Without this, "it seems better" is a guess. With three trials per task you will see that agents are not deterministic: the same task can pass twice and fail once.
 
-**Make it yours**: add harder tasks (a feature request with tests you write first, or a bug that spans two files). Add a column for "edited files outside the task's area". Plot pass rate against cost. This is Patchwork's eval dashboard in embryo.
+**Make it yours**: add harder tasks (a feature request with tests you write first, or a bug that spans two files). Add a column for "edited files outside the task's area". Plot pass rate against cost. That's the start of a real eval dashboard.
 
 ## Lab 5: a sandboxed environment
 
